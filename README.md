@@ -1,16 +1,39 @@
-## Hi there 👋
+Hi, I'm Sowja! 👋
 
-<!--
-**sowjagunaganti31/Sowjagunaganti31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student | Artificial Intelligence & Machine Learning
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Learning:
+
+- Python
+- Java
+- Data Structures
+- DBMS
+- Web Development
+
+🛠️ Technical Skills:
+
+- Python
+- Java
+- HTML & CSS
+- SQL
+
+📚 Currently Working On:
+
+- Improving my programming skills
+- Building beginner-friendly projects
+- Learning AI & Machine Learning
+
+🎯 Goals:
+
+- Become a skilled developer
+- Build real-world projects
+- Contribute to open-source projects
+
+📫 Connect With Me:
+
+- GitHub: https://github.com/sowjagunaganti31
+- LinkedIn: https://www.linkedin.com/in/sowja-gunaganti-3812b8440
+
+✨ learning • coding • growing 
