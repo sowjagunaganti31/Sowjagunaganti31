@@ -14,10 +14,9 @@ Hi, I'm Sowja! 👋
 
 🛠️ Technical Skills:
 
-- Python
-- Java
-- HTML & CSS
-- SQL
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,mysql,git,github,vscode" />
+</p>
 
 📚 Currently Working On:
 
