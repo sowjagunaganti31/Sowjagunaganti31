@@ -1,8 +1,41 @@
-Hi, I'm Sowja! 👋
+<div align="center">
 
-🎓 B.Tech Student | Artificial Intelligence & Machine Learning
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0077B6,50:3949AB,100:6A1B9A&height=150&section=header&text=SOWJA%20GUNAGANTI&fontSize=42&fontColor=ffffff&fontAlignY=55&animation=fadeIn" width="100%" />
 
-💻 Aspiring Software Developer
+</div>
+<div align="left">
+
+<h1>Hi, I'm Sowja Gunaganti 👋</h1>
+
+<h3>B.Tech AIML Student | Aspiring Software Developer</h3>
+
+I am a passionate B.Tech student specializing in Artificial Intelligence and Machine Learning.
+I am interested in programming, software development and emerging technologies.
+Currently, I am strengthening my coding skills and exploring new technical concepts.
+I believe in continuous learning, creativity and improving myself every day. 🚀
+
+</div>
+
+<hr>
+
+<h2 align="left"><b>👩🏻‍💻 ABOUT ME</b></h2>
+
+- 🎓 Pursuing B.Tech in Artificial Intelligence & Machine Learning.
+- 💻 Aspiring Software Developer with an interest in technology.
+- 🐍 Currently learning Python programming.
+- ☕ Exploring Java and C programming.
+- 📚 Learning Data Structures and Algorithms.
+- 🗄️ Building knowledge of Database Management Systems.
+- 🌐 Interested in Web Development.
+- 🤖 Curious about Artificial Intelligence and Machine Learning.
+- 🧠 Improving logical thinking and problem-solving skills.
+- 🌱 Always eager to learn new technologies and develop new skills.
+- 🎯 Goal: To become a skilled software developer.
+
+<hr>
+
+
+
 
 🌱 Currently Learning:
 
@@ -12,27 +45,46 @@ Hi, I'm Sowja! 👋
 - DBMS
 - Web Development
 
-🛠️ Technical Skills:
+<h2 align="left">🛠️ TECHNICAL SKILLS</h2>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,html,css,mysql,git,github,vscode" />
+<h3>💻 Programming Languages</h3>
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,c" />
 </p>
 
-📚 Currently Working On:
+<h3>🌐 Web Technologies</h3>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
 
-- Improving my programming skills
-- Building beginner-friendly projects
-- Learning AI & Machine Learning
+<h3>🗄️ Database</h3>
+<p>
+<img src="https://skillicons.dev/icons?i=mysql" />
+</p>
 
-🎯 Goals:
+<h3>⚙️ Developer Tools</h3>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
-- Become a skilled developer
-- Build real-world projects
-- Contribute to open-source projects
+<h3>🤖 Areas of Interest</h3>
+
+- Artificial Intelligence
+- Machine Learning
+- Data Structures & Algorithms
+- Software Development
+
+---
 
 📫 Connect With Me:
 
 - GitHub: https://github.com/sowjagunaganti31
 - LinkedIn: https://www.linkedin.com/in/sowja-gunaganti-3812b8440
 
-✨ learning • coding • growing 
+  <p align="center">
+  <b>Thanks for visiting my profile! 💙</b>
+  <br/>
+  <i>Dream • Code • Innovate</i>
+</p>
+
+
