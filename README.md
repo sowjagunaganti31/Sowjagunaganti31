@@ -75,6 +75,24 @@ I believe in continuous learning, creativity and improving myself every day. �
 - Software Development
 
 ---
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<!-- GitHub Stats -->
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sowjagunaganti31&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<!-- Most Used Languages -->
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sowjagunaganti31&layout=compact&theme=tokyonight&hide_border=true" />
+
+<!-- GitHub Streak -->
+<img width="70%" src="https://streak-stats.demolab.com?user=sowjagunaganti31&theme=tokyonight&hide_border=true" />
+
+
+</div>
+
+---
+
 
 📫 Connect With Me:
 
